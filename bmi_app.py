@@ -2,11 +2,11 @@
 import streamlit as st
 from openai import OpenAI
 
-NVIDIA_API_KEY = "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"
+
 
 client = OpenAI(
     base_url="https://integrate.api.nvidia.com/v1",
-    api_key=NVIDIA_API_KEY
+     api_key=st.secrets["NVIDIA_API_KEY"]
 )
 
 st.title("BMI Calculator")
